@@ -206,7 +206,7 @@ const fallbackCurriculumOverviewSection: AcademicsCurriculumOverviewSectionData 
         ),
         paragraph(
           "middle-school-curriculum-beyond-3",
-          "We don't just prepare students for high school - we prepare them for life. We guide them to turn uncertainty into ambition, ideas into impact, and dreams into achievable goals."
+          "We don't just prepare students for high school – we prepare them for life. We guide them to turn uncertainty into ambition, ideas into impact, and dreams into achievable goals."
         ),
       ],
     },
