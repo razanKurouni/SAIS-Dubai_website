@@ -1,0 +1,766 @@
+[
+  {
+    "_createdAt": "2026-09-21T11:52:23Z",
+    "_id": "site-academics-middle-school-page",
+    "_rev": "PTCzfmfLpX3baIfV7MTSBA",
+    "_type": "page",
+    "_updatedAt": "2026-11-25T08:19:49Z",
+    "hero": {
+      "heading": {
+        "_type": "sectionHeading",
+        "eyebrow": "Academics",
+        "title": "Middle School"
+      },
+      "image": {
+        "_type": "image",
+        "alt": "SAIS - Dubai middle school students reading together",
+        "asset": {
+          "_ref": "image-47e0d6fa8a24ef7b42a2081654270bef313cfbdd-2276x1123-jpg",
+          "_type": "reference"
+        }
+      },
+      "mobileImage": {
+        "_type": "image",
+        "alt": "SAIS - Dubai middle school students reading together",
+        "asset": {
+          "_ref": "image-87f30e97ca60647b03b1779723430fdad6093a2f-9504x7350-jpg",
+          "_type": "reference"
+        }
+      }
+    },
+    "route": "/academics/middle-school",
+    "sections": [
+      {
+        "_key": "overviewSection",
+        "_type": "imageTextSection",
+        "heading": {
+          "_type": "sectionHeading",
+          "description": [
+            {
+              "_key": "middle-school-overview",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "middle-school-overview-span",
+                  "_type": "span",
+                  "text": "As students transition into Grades 5 through 8, significant changes occur in their academic environment. They move from a homeroom setting to subject-based instruction, allowing for greater depth and specialization in each subject area. Additionally, students transition from co-educational to segregated classes, facilitating a focused learning environment that addresses the unique needs of learners at this stage of development."
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "title": "Stepping Into Specialized Learning"
+        },
+        "image": {
+          "_type": "image",
+          "alt": "SAIS - Dubai middle school students reading in the library",
+          "asset": {
+            "_ref": "image-5a31e726153f32e36ff2f99df1edaa964cc08c22-1556x1252-jpg",
+            "_type": "reference"
+          }
+        },
+        "slot": "overviewSection"
+      },
+      {
+        "_key": "tailoredInstructionSection",
+        "_type": "imageTextSection",
+        "heading": {
+          "_type": "sectionHeading",
+          "description": [
+            {
+              "_key": "middle-school-tailored-instruction",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "middle-school-tailored-instruction-span",
+                  "_type": "span",
+                  "text": "Transitions are carefully considered in the design of pedagogical approaches. Teachers utilize a variety of instructional strategies tailored to the subject area and the developmental stage of students, fostering independence, critical thinking, and collaborative skills. The curriculum is structured to provide a balanced blend of academic rigor, inquiry-based learning, and opportunities for exploration and self-discovery, ensuring that students thrive academically and socially during this transitional period.\n"
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "title": "Tailored Instruction for Every Stage of Learning"
+        },
+        "image": {
+          "_type": "image",
+          "alt": "SAIS - Dubai middle school student playing keyboard during music class",
+          "asset": {
+            "_ref": "image-71278639b3b6bd358b557a9a036bf32ee729da58-2420x1670-png",
+            "_type": "reference"
+          }
+        },
+        "slot": "tailoredInstructionSection"
+      },
+      {
+        "_key": "curriculumOverviewSection",
+        "_type": "textSection",
+        "heading": {
+          "_type": "sectionHeading",
+          "description": [
+            {
+              "_key": "middle-school-curriculum-intro",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "middle-school-curriculum-intro-span",
+                  "_type": "span",
+                  "text": "We use the DRDP (Desired Results Developmental Profile) assessment which is an observational and portfolio-based assessment that measures young children’s learning and development. More specifically, it measures progress on the following six “desired results”.\n"
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "title": "The Curriculum"
+        },
+        "slot": "curriculumOverviewSection"
+      },
+      {
+        "_key": "curriculumOverviewSection-firstBlock",
+        "_type": "imageTextSection",
+        "heading": {
+          "_type": "sectionHeading",
+          "description": [
+            {
+              "_key": "middle-school-curriculum-program-1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "middle-school-curriculum-program-1-span",
+                  "_type": "span",
+                  "text": "Our Middle School program offers a strong academic foundation across a wide range of subjects while nurturing the whole child. Students are encouraged to become active participants in their learning, with an emphasis on independence, innovation, and responsibility."
+                }
+              ],
+              "style": "normal"
+            },
+            {
+              "_key": "05ccb520d1cf",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "59e23388c303",
+                  "_type": "span",
+                  "text": "In addition to that, our program is designed to meet the dynamic needs of the adolescent learner. With student voice at the center, we provide a learning experience that encourages independent thinking, responsible risk-taking, and bold exploration across all subject areas. Through collaborative learning, inquiry-based projects, and real-world application, our students learn how to think, not just what to think."
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "title": "Middle School Program"
+        },
+        "image": {
+          "_type": "image",
+          "alt": "SAIS Dubai middle school classroom discussion",
+          "asset": {
+            "_ref": "image-8042814f14db34ec127778838d112bffe4bcae54-1528x1252-jpg",
+            "_type": "reference"
+          }
+        },
+        "slot": "curriculumOverviewSection.firstBlock"
+      },
+      {
+        "_key": "curriculumOverviewSection-secondBlock",
+        "_type": "imageTextSection",
+        "heading": {
+          "_type": "sectionHeading",
+          "description": [
+            {
+              "_key": "middle-school-curriculum-beyond-1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "middle-school-curriculum-beyond-1-span",
+                  "_type": "span",
+                  "text": "Beyond the classroom, SAIS Middle School offers a variety of extracurricular activities and after-school clubs, such as chess, robotics, cooking, and more. These programs develop students’ interests, confidence, and leadership skills."
+                }
+              ],
+              "style": "normal"
+            },
+            {
+              "_key": "b334f09ef1ca",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a4b3556bc4d9",
+                  "_type": "span",
+                  "text": "Through local celebrations like National Day, Ramadan, and Eid, and global initiatives like Earth Day, cancer awareness campaigns, and International Day, students gain a deeper appreciation of both their heritage and the wider world."
+                }
+              ],
+              "style": "normal"
+            },
+            {
+              "_key": "3f335a8df489",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "8c6620cd6dbf",
+                  "_type": "span",
+                  "text": "We don’t just prepare students for high school we prepare them for life. We guide them to turn uncertainty into ambition, ideas into impact, and dreams into achievable goals."
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "title": "Beyond the Classroom"
+        },
+        "image": {
+          "_type": "image",
+          "alt": "SAIS Dubai teacher supporting a middle school student",
+          "asset": {
+            "_ref": "image-c7ae4914ee42e580b685846190b8d0468544fe44-1528x1252-jpg",
+            "_type": "reference"
+          }
+        },
+        "slot": "curriculumOverviewSection.secondBlock"
+      },
+      {
+        "_key": "assessmentSection",
+        "_type": "entriesSection",
+        "heading": {
+          "_type": "sectionHeading",
+          "description": [
+            {
+              "_key": "middle-school-assessment",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "middle-school-assessment-span",
+                  "_type": "span",
+                  "text": "Assessment in Middle School follows a balanced approach that integrates formative assessment, such as observations, classwork, and ongoing feedback, with summative assessment, including quizzes, projects, and exams to evaluate student understanding. This process is aligned with international standards and supported by global benchmarking tools such as MAP Growth (NWEA) and CAT4, as well as Arabic international assessments, ensuring data-driven instruction, continuous progress monitoring, and personalized learning that supports every student’s academic growth and development across all subjects."
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "title": "Assessment"
+        },
+        "image": {
+          "_type": "image",
+          "alt": "SAIS - Dubai middle school students reviewing a book together",
+          "asset": {
+            "_ref": "image-827dd613240fcaf0e0c3d9ba4ab15a2db0e0e67f-1528x1312-jpg",
+            "_type": "reference"
+          }
+        },
+        "slot": "assessmentSection"
+      },
+      {
+        "_key": "supportProgramsSection",
+        "_type": "cardsSection",
+        "cards": [
+          {
+            "_key": "students-of-determination",
+            "_type": "card",
+            "description": "Students with special educational needs and/or disabilities (SEND/SOD) are supported through individualized education plans (IEPs), push-in/pull-out support services, and tailored curriculum, instruction, and assessments.",
+            "icon": {
+              "_type": "image",
+              "alt": "Students of Determination",
+              "asset": {
+                "_ref": "image-ba804897ea3c99a7f41a5514bb2a091b7d66a00f-337x343-png",
+                "_type": "reference"
+              }
+            },
+            "iconType": "determination",
+            "title": "Students of Determination"
+          },
+          {
+            "_key": "gifted-and-talented",
+            "_type": "card",
+            "description": "Students with identified gifts and/or talents are provided with enrichment and accelerated programs as comprehensively stated and elaborated on in their advanced learning plans (ALPs).",
+            "icon": {
+              "_type": "image",
+              "alt": "Gifted and Talented Students",
+              "asset": {
+                "_ref": "image-4d0c585e2972265c4e4b51dc962480e613c4ec67-300x343-png",
+                "_type": "reference"
+              }
+            },
+            "iconType": "gifted",
+            "title": "Gifted and Talented Students"
+          },
+          {
+            "_key": "eal-learners",
+            "_type": "card",
+            "description": "Students with additional English language needs are identified through WIDA screener and supported with tiered interventions.",
+            "icon": {
+              "_type": "image",
+              "alt": "EAL Learners",
+              "asset": {
+                "_ref": "image-de0d066a3670cf1a07bb9151e584011203ed26e0-311x343-png",
+                "_type": "reference"
+              }
+            },
+            "iconType": "eal",
+            "title": "EAL Learners"
+          },
+          {
+            "_key": "academic-counseling",
+            "_type": "card",
+            "description": "Students in all phases are provided with integrated support through counseling, pastoral care, and academic planning.",
+            "icon": {
+              "_type": "image",
+              "alt": "Academic Counseling",
+              "asset": {
+                "_ref": "image-e2f2b5cf1a5f1cab1c034b0053631e8b0653ee6c-287x333-png",
+                "_type": "reference"
+              }
+            },
+            "iconType": "counseling",
+            "title": "Academic Counseling"
+          },
+          {
+            "_key": "differentiation",
+            "_type": "card",
+            "description": "Internal and external assessment data as well as observational feedback are used to design targeted interventions and personalized instruction.",
+            "icon": {
+              "_type": "image",
+              "alt": "Differentiation",
+              "asset": {
+                "_ref": "image-50f88a282e3a80618b952ed91241d5200a787cc6-328x333-png",
+                "_type": "reference"
+              }
+            },
+            "iconType": "differentiation",
+            "title": "Differentiation"
+          }
+        ],
+        "heading": {
+          "_type": "sectionHeading",
+          "title": "Inclusion & Support Programs"
+        },
+        "slot": "supportProgramsSection"
+      },
+      {
+        "_key": "learningPhasesElementaryImage",
+        "_type": "imageTextSection",
+        "image": {
+          "_type": "image",
+          "alt": "SAIS - Dubai elementary students participating in a music class",
+          "asset": {
+            "_ref": "image-c1a693c7f5c8c1f0686993f677276f773d864ced-1560x1312-jpg",
+            "_type": "reference"
+          }
+        },
+        "slot": "learningPhasesElementaryImage"
+      },
+      {
+        "_key": "arabicSection",
+        "_type": "textSection",
+        "body": [
+          {
+            "_key": "en01",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "en01s0",
+                "_type": "span",
+                "marks": [],
+                "text": "Arabic Language Curriculum"
+              }
+            ],
+            "markDefs": [],
+            "style": "h3"
+          },
+          {
+            "_key": "en02",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "en02s0",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "Motto: "
+              },
+              {
+                "_key": "en02s1",
+                "_type": "span",
+                "marks": [],
+                "text": "“We Analyze Deeply… Think Critically… and Create Through Language.”"
+              }
+            ],
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "en03",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "en03s0",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "For Arab Students: "
+              },
+              {
+                "_key": "en03s1",
+                "_type": "span",
+                "marks": [],
+                "text": "The curriculum focuses on analyzing and critically evaluating literary and informational texts, supporting arguments with relevant evidence, and developing higher-order thinking skills. Students are encouraged to integrate modern technologies into their learning experiences, enhancing their ability to construct knowledge, think independently, and express ideas creatively."
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "en04",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "en04s0",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "For Non-Arab Students: "
+              },
+              {
+                "_key": "en04s1",
+                "_type": "span",
+                "marks": [],
+                "text": "The curriculum advances students’ language proficiency by strengthening reading comprehension, developing more extensive writing skills, and encouraging meaningful, in-depth conversations. It also promotes an understanding of the cultural dimensions of the Arabic language through carefully selected texts appropriate to students’ academic and linguistic levels."
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "en05",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "en05s0",
+                "_type": "span",
+                "marks": [],
+                "text": "Islamic Education Curriculum"
+              }
+            ],
+            "markDefs": [],
+            "style": "h3"
+          },
+          {
+            "_key": "en06",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "en06s0",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "For Arab Students: "
+              },
+              {
+                "_key": "en06s1",
+                "_type": "span",
+                "marks": [],
+                "text": "The curriculum deepens students’ understanding of Islamic principles, Quranic interpretation (Tafsir), Hadith, and Islamic teachings. It encourages students to draw inspiration from the exemplary character of Prophet Muhammad (peace be upon him), influential Islamic figures, and national role models, fostering strong moral values and responsible behavior."
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "en07",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "en07s0",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "For Non-Arab Students: "
+              },
+              {
+                "_key": "en07s1",
+                "_type": "span",
+                "marks": [],
+                "text": "The curriculum introduces students to the life and teachings of Prophet Muhammad (peace be upon him) and fundamental Islamic moral values through approaches tailored to their linguistic and cultural backgrounds. It promotes a deeper understanding of the role of Islam in shaping society and encourages students to apply ethical principles in their daily lives."
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          },
+          {
+            "_key": "en08",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "en08s0",
+                "_type": "span",
+                "marks": [],
+                "text": "Social Studies Curriculum"
+              }
+            ],
+            "markDefs": [],
+            "style": "h3"
+          },
+          {
+            "_key": "en09",
+            "_type": "block",
+            "children": [
+              {
+                "_key": "en09s0",
+                "_type": "span",
+                "marks": [
+                  "strong"
+                ],
+                "text": "For Arab and Non-Arab Students: "
+              },
+              {
+                "_key": "en09s1",
+                "_type": "span",
+                "marks": [],
+                "text": "The curriculum shapes students’ awareness of the UAE’s history, geography, and achievements, and develops their ability to analyze social and environmental issues and practice positive citizenship, while providing language and cultural support for non-Arab students."
+              }
+            ],
+            "level": 1,
+            "listItem": "bullet",
+            "markDefs": [],
+            "style": "normal"
+          }
+        ],
+        "heading": {
+          "_type": "sectionHeading",
+          "title": "Arabic Subjects in Middle School"
+        },
+        "slot": "arabicSection"
+      }
+    ],
+    "seo": {
+      "_type": "seo",
+      "description": "Explore Middle School academics at Sharjah American International School Dubai.",
+      "title": "Middle School | Academics | SAIS - Dubai"
+    },
+    "title": "Middle School"
+  },
+  {
+    "_createdAt": "2026-09-21T11:52:23Z",
+    "_id": "site-student-inclusion-page",
+    "_rev": "PTCzfmfLpX3baIfV7MTSBA",
+    "_type": "page",
+    "_updatedAt": "2026-11-25T08:19:49Z",
+    "hero": {
+      "heading": {
+        "_type": "sectionHeading",
+        "title": "Student\nInclusion"
+      },
+      "image": {
+        "_type": "image",
+        "alt": "SAIS - Dubai students learning in class",
+        "asset": {
+          "_ref": "image-8dfcd8f6a736936406f89f34501620a030b1dfc1-9504x6336-jpg",
+          "_type": "reference"
+        }
+      },
+      "mobileImage": {
+        "_type": "image",
+        "alt": "SAIS - Dubai students learning in class",
+        "asset": {
+          "_ref": "image-babb2e63136f2cebada138e32b6e3e6f2aa76265-9504x9349-jpg",
+          "_type": "reference"
+        }
+      }
+    },
+    "route": "/student-inclusion",
+    "sections": [
+      {
+        "_key": "introSection",
+        "_type": "imageTextSection",
+        "heading": {
+          "_type": "sectionHeading",
+          "description": [
+            {
+              "_key": "student-inclusion-intro",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "student-inclusion-intro-text",
+                  "_type": "span",
+                  "text": "Inclusion is a core value embraced by the entire school community. The commitment to equitable access to learning opportunities is evident in the school’s open admission policy and inclusive practices tailored to meet the diverse needs of all learners. "
+                }
+              ],
+              "style": "normal"
+            },
+            {
+              "_key": "7242cfbe3fd4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "student-inclusion-intro-text",
+                  "_type": "span",
+                  "text": "Specialized programs cater to students of determination, those on learning support programs, and those with additional language needs, ensuring every student can thrive. Investment in additional resources and student support services, including dedicated Special Educational Needs Coordinator (SENCO) and social and emotional counselors, underscores the school’s dedication to supporting every learner."
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "title": "Investing in Continuous Professional Growth"
+        },
+        "image": {
+          "_type": "image",
+          "alt": "SAIS - Dubai student reading outdoors",
+          "asset": {
+            "_ref": "image-64affc6b03b0f88ceb55052b0be8724bb19c5f1d-1528x1312-jpg",
+            "_type": "reference"
+          }
+        },
+        "slot": "introSection"
+      },
+      {
+        "_key": "approachSection",
+        "_type": "imageTextSection",
+        "heading": {
+          "_type": "sectionHeading",
+          "description": [
+            {
+              "_key": "student-inclusion-approach-1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "student-inclusion-approach-1-text",
+                  "_type": "span",
+                  "text": "Rigorous assessment data analyses guide efforts to address the varying needs of the diverse student body, shaping curriculum design, adaptation, and lesson planning. Curriculum enrichment initiatives integrate critical issues, promoting awareness and understanding from an early age. Peer mentoring programs, community service projects, and thoughtfully curated resources further promote inclusivity and representation within the learning community."
+                }
+              ],
+              "style": "normal"
+            },
+            {
+              "_key": "0c1a2acb22a4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d32e388117ee",
+                  "_type": "span",
+                  "text": "Ethical practice is paramount, with all members committed to upholding ethical standards. Through surveys, student leadership opportunities, parental engagement initiatives, and an open-door policy, we foster a positive and welcoming learning environment where every member feels a sense of belonging."
+                }
+              ],
+              "style": "normal"
+            }
+          ],
+          "title": "Inclusive Learning Community"
+        },
+        "image": {
+          "_type": "image",
+          "alt": "SAIS - Dubai inclusive classroom activity",
+          "asset": {
+            "_ref": "image-8b6b6ee0361ec6153f816a3a4e5abda977547e74-2005x1670-jpg",
+            "_type": "reference"
+          }
+        },
+        "slot": "approachSection"
+      },
+      {
+        "_key": "supportProgramsSection",
+        "_type": "cardsSection",
+        "cards": [
+          {
+            "_key": "students-of-determination",
+            "_type": "card",
+            "description": "Students with special educational needs and/or disabilities (SEND/SOD) are supported through individualized education plans (IEPs), push-in/pull-out support services, and tailored curriculum, instruction, and assessments.",
+            "icon": {
+              "_type": "image",
+              "alt": "Students of determination icon",
+              "asset": {
+                "_ref": "image-14248a6bdb6d211b186846499ac6aeafc5f86926-337x343-jpg",
+                "_type": "reference"
+              }
+            },
+            "iconType": "determination",
+            "title": "Students of Determination"
+          },
+          {
+            "_key": "gifted-talented",
+            "_type": "card",
+            "description": "Students with identified gifts and/or talents are provided with enrichment and accelerated programs as comprehensively stated and elaborated on in their advanced learning plans (ALPs).",
+            "icon": {
+              "_type": "image",
+              "alt": "Gifted and talented students icon",
+              "asset": {
+                "_ref": "image-9e1fd4a6dd6cac227a0ef7d8a8f1bd2e864a58f5-300x343-jpg",
+                "_type": "reference"
+              }
+            },
+            "iconType": "gifted",
+            "title": "Gifted and Talented Students"
+          },
+          {
+            "_key": "eal-learners",
+            "_type": "card",
+            "description": "Students with additional English language needs are identified through WIDA screener and supported with tiered interventions.",
+            "icon": {
+              "_type": "image",
+              "alt": "EAL learners icon",
+              "asset": {
+                "_ref": "image-313d36024d972c850c067750afdc2a468c1063b3-311x343-jpg",
+                "_type": "reference"
+              }
+            },
+            "iconType": "eal",
+            "title": "EAL Learners"
+          },
+          {
+            "_key": "counselling-support",
+            "_type": "card",
+            "description": "Students in all phases are provided with integrated support through counseling, pastoral care, and academic planning.",
+            "icon": {
+              "_type": "image",
+              "alt": "Counseling and Support Services",
+              "asset": {
+                "_ref": "image-00e9798909781ba4ab31eb56a1caef56f31a89e7-287x333-png",
+                "_type": "reference"
+              }
+            },
+            "iconType": "counseling",
+            "title": "Academic Counseling"
+          },
+          {
+            "_key": "c3b276c5582c",
+            "_type": "card",
+            "description": "Internal and external assessment data as well as observational feedback are used to design targeted interventions and personalized instruction.",
+            "icon": {
+              "_type": "image",
+              "alt": "Differentiation",
+              "asset": {
+                "_ref": "image-14cc2a56dec880b8c5d4c74d4be34492f4284b4d-328x333-png",
+                "_type": "reference"
+              }
+            },
+            "title": "Differentiation"
+          }
+        ],
+        "heading": {
+          "_type": "sectionHeading",
+          "title": "Inclusion & Support Programs"
+        },
+        "slot": "supportProgramsSection"
+      }
+    ],
+    "seo": {
+      "_type": "seo",
+      "description": "Learn about student inclusion and support programs at SAIS - Dubai.",
+      "image": {
+        "_type": "image",
+        "alt": "SAIS - Dubai students learning in class",
+        "asset": {
+          "_ref": "image-8dfcd8f6a736936406f89f34501620a030b1dfc1-9504x6336-jpg",
+          "_type": "reference"
+        }
+      },
+      "title": "Student Inclusion | SAIS - Dubai"
+    },
+    "title": "Student Inclusion"
+  }
+]

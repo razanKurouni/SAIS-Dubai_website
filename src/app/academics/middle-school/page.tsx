@@ -158,7 +158,11 @@ const fallbackCurriculumOverviewSection: AcademicsCurriculumOverviewSectionData 
     description: [
       paragraph(
         "middle-school-curriculum-intro",
-        'We use the DRDP (Desired Results Developmental Profile) assessment which is an observational and portfolio-based assessment that measures young children\'s learning and development. More specifically, it measures progress on the following six "desired results".'
+        "The Middle School curriculum is designed to deepen students’ subject knowledge while continuing to develop critical thinking, creativity, communication, and independent learning skills."
+      ),
+      paragraph(
+        "middle-school-curriculum-intro-2",
+        "Students engage in a balanced academic program that includes core subjects, specialist instruction, electives, and enrichment opportunities that support both academic and personal growth."
       ),
     ],
   },

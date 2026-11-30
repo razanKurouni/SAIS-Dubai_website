@@ -40,7 +40,7 @@ function paragraph(_key: string, text: string): PortableTextBlock {
 
 const fallbackIntroSection: ImageTextSection = {
   heading: {
-    title: "Investing in Continuous\nProfessional Growth",
+    title: "Building a Culture of Inclusion & Belonging",
     description: [
       paragraph(
         "student-inclusion-intro",
