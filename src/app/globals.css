@@ -806,6 +806,35 @@ button[aria-label="Open Next.js Dev Tools"] {
   }
 }
 
+/* Careers hero, stacked 541-920px: as on Our Team, the photo starts just below the wave over the photo's own
+   backdrop grey. The wave dips lowest (116px) over the two women on the left, so the photo also sits low enough
+   for every face to clear it. 540px and narrower keep the whole photo: the faces already clear the wave there. */
+@media (min-width: 541px) and (max-width: 920px) {
+  .careers-hero .page-hero__media {
+    background: #cdd3d8;
+  }
+
+  .careers-hero .page-hero__media picture {
+    position: absolute;
+    inset: 84px 0 0;
+  }
+
+  .careers-hero .page-hero__image {
+    object-position: center 42%;
+  }
+}
+
+/* 541-767px: the photo frame is only 250px tall here, so the photo starts higher and sits so the chins stay in frame. */
+@media (min-width: 541px) and (max-width: 767px) {
+  .careers-hero .page-hero__media picture {
+    top: clamp(64px, calc(130px - 8.5vw), 84px);
+  }
+
+  .careers-hero .page-hero__image {
+    object-position: center 33%;
+  }
+}
+
 .page-hero__panel-svg {
   pointer-events: none;
   position: absolute;
