@@ -523,14 +523,6 @@ button[aria-label="Open Next.js Dev Tools"] {
   background: transparent;
   box-shadow: none;
   overflow: hidden;
-  transition:
-    height 420ms cubic-bezier(0.16, 1, 0.3, 1),
-    padding 420ms cubic-bezier(0.16, 1, 0.3, 1),
-    border-color 360ms ease,
-    background 360ms ease,
-    box-shadow 420ms ease,
-    backdrop-filter 360ms ease,
-    -webkit-backdrop-filter 360ms ease;
 }
 
 .site-header__inner::before {
@@ -9354,13 +9346,22 @@ img:where(
   display: block;
   width: clamp(198px, 25vw, 330px);
   height: auto;
-  transition:
-    width 420ms cubic-bezier(0.16, 1, 0.3, 1),
-    transform 500ms ease;
+  transition: transform 500ms ease;
 }
 
 .site-header.is-scrolled .site-header__logo {
   width: clamp(260px, 24vw, 330px);
+}
+
+/* Loads the scrolled (colour) logo up front, so the swap on scroll happens in the same frame. Never visible. */
+.site-header__logo-preload {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
 }
 
 .site-header__brand:hover {

@@ -174,6 +174,17 @@ export function SiteHeader({
             priority
             className="site-header__logo"
           />
+          {!isSolid ? (
+            <Image
+              src={scrolledLogo?.url || fallbackSolidLogo.url}
+              alt=""
+              aria-hidden="true"
+              width={481}
+              height={109}
+              loading="eager"
+              className="site-header__logo-preload"
+            />
+          ) : null}
         </Link>
 
         <nav className="site-header__nav" aria-label="Primary navigation">
