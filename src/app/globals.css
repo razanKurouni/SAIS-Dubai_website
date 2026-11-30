@@ -4358,12 +4358,21 @@ a.contact-info-section__item-text:hover {
 
 .hero-contact-band__button--teal {
   --contact-action-color: var(--sais-accent);
+  position: relative;
 }
 
 /* Apply Now fills with its own text colour on hover, like Book a Tour and Careers (Website
-   Review, Nov 2026). The band is that same turquoise, so a white ring keeps the button's shape. */
-.hero-contact-band__button--teal:hover {
-  box-shadow: inset 0 0 0 1.5px #ffffff;
+   Review, Nov 2026). The band is that same turquoise, so a white ring keeps the button's shape.
+   The ring is a 2px border on a layer over the button: browsers draw borders in whole screen
+   pixels, so it is the same on all four sides at any zoom. The 1.5px inset shadow it replaces
+   came out thicker on some sides than others (Website Review, 30 Nov 2026). */
+.hero-contact-band__button--teal:hover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid #ffffff;
+  border-radius: inherit;
+  pointer-events: none;
 }
 
 .hero-contact-band__button--orange {
