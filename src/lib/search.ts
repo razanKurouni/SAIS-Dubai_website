@@ -1,5 +1,6 @@
 import { PAGE_SPECS, pageDocumentId, slotLabel, specIdFromDocumentId } from "@/content/page-spec";
 import { getSanityClient } from "@/lib/sanity";
+import { builderSearchQuery } from "@/sanity/queries/builder";
 
 export type SearchResult = {
   id: string;
@@ -84,12 +85,46 @@ function normalize(text: string) {
   return text.replace(/\s+/g, " ").trim();
 }
 
+/** Page Builder (test): a builder page and each of its titled sections. */
+function builderEntries(document: Record<string, unknown>): IndexEntry[] {
+  const id = String(document._id ?? "");
+  const slug = (document.slug as { current?: string } | undefined)?.current;
+  if (!slug) return [];
+  const path = `/${slug}`;
+  const hero = document.hero as Record<string, unknown> | undefined;
+  const pageTitle = normalize(String(hero?.title || document.title || "")) || slug;
+  const entries: IndexEntry[] = [
+    { id, page: pageTitle, path, section: pageTitle, isPageEntry: true, title: `${String(document.title ?? "")} ${pageTitle}`.trim(), text: "" },
+  ];
+  const sections = Array.isArray(document.sections) ? (document.sections as Array<Record<string, unknown>>) : [];
+  sections.forEach((section, index) => {
+    if (!section || typeof section !== "object") return;
+    const parts: string[] = [];
+    collectText(section, parts);
+    const text = normalize(parts.join(" "));
+    if (!text) return;
+    const title = normalize(sectionTitle(section));
+    const key = typeof section._key === "string" ? section._key : String(index);
+    if (!title) {
+      entries[0].text = normalize(`${entries[0].text} ${text}`);
+      return;
+    }
+    entries.push({ id: `${id}:${key}`, page: pageTitle, path, section: title, isPageEntry: false, title, text });
+  });
+  return entries;
+}
+
 function buildEntries(documents: Array<Record<string, unknown>>): IndexEntry[] {
   const entries: IndexEntry[] = [];
 
   for (const document of documents) {
     const id = String(document._id ?? "");
     const type = String(document._type ?? "");
+
+    if (type === "builderPage") {
+      entries.push(...builderEntries(document));
+      continue;
+    }
 
     if (type === "newsPost") {
       const slug = (document.slug as { current?: string } | undefined)?.current;
@@ -160,11 +195,15 @@ async function getEntries(): Promise<IndexEntry[]> {
   if (cachedEntries && Date.now() - cachedEntries.builtAt < CACHE_MS) return cachedEntries.entries;
   const client = getSanityClient();
   const ids = Object.keys(PAGE_ROUTES);
-  const documents = await client.fetch<Array<Record<string, unknown>>>(
-    `*[!(_id in path("drafts.**")) && ((_type == "page" && _id in $ids) || _type == "newsPost")]`,
-    { ids },
-  );
-  const entries = buildEntries(documents);
+  const [documents, builderPages] = await Promise.all([
+    client.fetch<Array<Record<string, unknown>>>(
+      `*[!(_id in path("drafts.**")) && ((_type == "page" && _id in $ids) || _type == "newsPost")]`,
+      { ids },
+    ),
+    // Page Builder (test): published builder pages; a failure here never breaks the rest of the search.
+    client.fetch<Array<Record<string, unknown>>>(builderSearchQuery).catch(() => []),
+  ]);
+  const entries = buildEntries([...documents, ...builderPages]);
   cachedEntries = { builtAt: Date.now(), entries };
   return entries;
 }

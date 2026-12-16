@@ -6,6 +6,7 @@ import { applyDesign } from "@/design/apply-design";
 import { PAGE_DESIGN } from "@/design/page-design";
 import { mapLegacySectionsToHomepage } from "@/lib/content";
 import * as adapt from "@/lib/adapters/pages";
+import { getBuilderNavigation } from "@/lib/builder";
 import { pageDocumentId } from "@/content/page-spec";
 import type {
   AboutPageData,
@@ -115,10 +116,17 @@ async function adaptedPage<T>(id: string, adapter: (page: CmsPage) => T, useCdn 
 
 export async function getHomepage(): Promise<HomepageData> {
   try {
-    const [page, settings, newsPosts] = await Promise.all([getPage("homepage-main"), getSiteSettings(), getNewsPosts()]);
+    const [page, settings, newsPosts, builderNavigation] = await Promise.all([
+      getPage("homepage-main"),
+      getSiteSettings(),
+      getNewsPosts(),
+      getBuilderNavigation(),
+    ]);
+    // Page Builder (test): extra menu / footer links from the builder menu settings.
+    const builder = { builderMenu: builderNavigation.menu, builderFooterLinks: builderNavigation.footerLinks };
 
     if (!page) {
-      return mapLegacySectionsToHomepage([]);
+      return { ...mapLegacySectionsToHomepage([]), ...builder };
     }
 
     const homepage = applyDesign(adapt.adaptHomepage(page, settings), PAGE_DESIGN["homepage-main"]);
@@ -140,6 +148,7 @@ export async function getHomepage(): Promise<HomepageData> {
 
     return {
       ...homepage,
+      ...builder,
       news: {
         ...homepage.news,
         heading: homepage.news?.heading || { title: "Latest News" },

@@ -25,7 +25,7 @@ type HomePageProps = {
 export function HomePage({ data, instagramPosts }: HomePageProps) {
   return (
     <div className="preview-page">
-      <SiteHeader settings={data?.header} links={data?.navigation} />
+      <SiteHeader settings={data?.header} links={data?.navigation} extraMenu={data?.builderMenu} />
 
       <main id="home" className="preview-main">
         <HomeHero hero={data?.hero} />
@@ -43,7 +43,7 @@ export function HomePage({ data, instagramPosts }: HomePageProps) {
         <SocialSection section={data?.instagram} posts={instagramPosts} />
       </main>
 
-      <SiteFooter footer={data?.footer} />
+      <SiteFooter footer={data?.footer} extraQuickLinks={data?.builderFooterLinks} />
       <SearchJump />
     </div>
   );

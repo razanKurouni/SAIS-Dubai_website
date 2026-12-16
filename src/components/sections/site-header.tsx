@@ -11,12 +11,16 @@ import { SaisWaveMark } from "@/components/ui/sais-wave-mark";
 import { useBodyScrollLock } from "@/hooks/use-body-scroll-lock";
 import { useScrollThreshold } from "@/hooks/use-scroll-threshold";
 import type { Cta, HeaderSettings, LinkField } from "@/types/sanity";
+import type { BuilderMenuEntry } from "@/types/builder";
+import { BUILDER_MENU_PLACEMENTS } from "@/content/builder-menu";
 
 type SiteHeaderProps = {
   brandHref?: string;
   settings?: HeaderSettings;
   links?: LinkField[];
   variant?: "home" | "solid";
+  /** Page Builder (test): extra links merged into the menu groups or added as top-level items. */
+  extraMenu?: BuilderMenuEntry[];
 };
 
 const fallbackLinks: LinkField[] = [
@@ -35,7 +39,8 @@ const fallbackHeader: Required<Pick<HeaderSettings, "bookTourButton" | "applyNow
 type MenuSection = {
   title: string;
   href?: string;
-  items?: Array<{ label: string; href?: string }>;
+  items?: Array<{ label: string; href?: string; openInNewTab?: boolean }>;
+  openInNewTab?: boolean;
 };
 
 const socialLinks = [
@@ -56,6 +61,7 @@ export function SiteHeader({
   settings,
   links = [],
   variant = "home",
+  extraMenu,
 }: SiteHeaderProps) {
   const isSolid = variant === "solid";
   const isScrolled = useScrollThreshold(18);
@@ -87,7 +93,10 @@ export function SiteHeader({
   const menuIcon = settings?.menuIcon;
   const bookTourButton = settings?.bookTourButton || fallbackHeader.bookTourButton;
   const applyNowButton = settings?.applyNowButton || fallbackHeader.applyNowButton;
-  const baseMenuSections = useMemo(() => buildMenuSections(navLinks), [navLinks]);
+  const baseMenuSections = useMemo(
+    () => mergeBuilderMenu(buildMenuSections(navLinks), extraMenu),
+    [navLinks, extraMenu],
+  );
   const activeSectionTitle = useMemo(
     () => findActiveMenuSection(baseMenuSections, pathname)?.title,
     [baseMenuSections, pathname],
@@ -301,6 +310,8 @@ export function SiteHeader({
                         <Link
                           href={section.href || "#"}
                           className="sais-menu-section__title"
+                          target={section.openInNewTab ? "_blank" : undefined}
+                          rel={section.openInNewTab ? "noreferrer" : undefined}
                           onClick={closeMenu}
                         >
                           {section.title}
@@ -323,6 +334,8 @@ export function SiteHeader({
                               <Link
                                 key={`${section.title}-${item.label}`}
                                 href={item.href || "#"}
+                                target={item.openInNewTab ? "_blank" : undefined}
+                                rel={item.openInNewTab ? "noreferrer" : undefined}
                                 className={`sais-menu-subitem${isActive ? " is-active" : ""}`}
                                 aria-current={isActive ? "page" : undefined}
                                 onClick={closeMenu}
@@ -453,6 +466,40 @@ function buildMenuSections(links: LinkField[]): MenuSection[] {
     { title: "Contact Us", href: mapHref("Contact", "/contact-us") },
     { title: "Careers", href: "/careers" },
   ];
+}
+
+/**
+ * Page Builder (test): adds the builder menu links to the fixed menu. A link
+ * goes at the end of its group, or becomes a top-level item before
+ * "News & Events" or at the end. Without builder links the menu is unchanged.
+ */
+function mergeBuilderMenu(sections: MenuSection[], extraMenu?: BuilderMenuEntry[]): MenuSection[] {
+  if (!extraMenu?.length) return sections;
+
+  const merged = sections.map((section) => ({ ...section, items: section.items ? [...section.items] : undefined }));
+  const beforeNews: MenuSection[] = [];
+  const atEnd: MenuSection[] = [];
+  const usedTitles = new Set(merged.map((section) => section.title));
+
+  for (const entry of extraMenu) {
+    const group = BUILDER_MENU_PLACEMENTS.find((placement) => placement.value === entry.placement)?.group;
+    const groupSection = group ? merged.find((section) => section.title === group) : undefined;
+
+    if (groupSection?.items) {
+      groupSection.items.push({ label: entry.label, href: entry.href, openInNewTab: entry.openInNewTab });
+      continue;
+    }
+
+    // Top-level titles are used as keys, so a repeated title is skipped.
+    if (usedTitles.has(entry.label)) continue;
+    usedTitles.add(entry.label);
+    const item: MenuSection = { title: entry.label, href: entry.href, openInNewTab: entry.openInNewTab };
+    (entry.placement === "top-end" ? atEnd : beforeNews).push(item);
+  }
+
+  const newsIndex = merged.findIndex((section) => section.title === "News & Events");
+  const insertAt = newsIndex >= 0 ? newsIndex : merged.length;
+  return [...merged.slice(0, insertAt), ...beforeNews, ...merged.slice(insertAt), ...atEnd];
 }
 
 function filterMenuSections(sections: MenuSection[], query: string) {

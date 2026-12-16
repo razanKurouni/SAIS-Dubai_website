@@ -86,13 +86,14 @@ export function SitePageShell({
         settings={headerSettings}
         links={navigation}
         variant="solid"
+        extraMenu={data?.builderMenu}
       />
 
       <main className={mainClassName}>
         {children}
       </main>
 
-      <SiteFooter footer={data?.footer} />
+      <SiteFooter footer={data?.footer} extraQuickLinks={data?.builderFooterLinks} />
       <SearchJump />
     </div>
   );

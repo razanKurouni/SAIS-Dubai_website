@@ -1,3 +1,5 @@
+import type { BuilderMenuEntry } from "@/types/builder";
+
 export type PortableTextSpan = {
   _key?: string;
   _type?: "span";
@@ -1081,6 +1083,10 @@ export type HomepageData = {
     socialLinks?: LinkField[];
   };
   footer?: SiteFooter;
+  /** Page Builder (test): extra site-menu links from the builder menu settings. */
+  builderMenu?: BuilderMenuEntry[];
+  /** Page Builder (test): extra footer Quick Links. */
+  builderFooterLinks?: LinkField[];
 };
 
 export type LegacyHomeSection = {

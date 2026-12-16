@@ -15820,3 +15820,15 @@ a.school-policy-card__cover:hover {
     padding-bottom: 40px;
   }
 }
+
+/* ── Page Builder (test) ─────────────────────────────────────────
+   Only for pages made in the Page Builder (.builder-page); the fixed
+   pages are not affected. Blocks there can follow each other in any
+   order, so two gaps the fixed pages never needed are added here. */
+body .builder-page .faq-grid-section__title {
+  margin-bottom: clamp(30px, 4vw, 48px);
+}
+
+.builder-page .hero-contact-band {
+  padding-bottom: clamp(36px, 4vw, 64px);
+}

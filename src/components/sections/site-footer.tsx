@@ -6,6 +6,8 @@ import type { FooterContactItem, LinkField, SiteFooter as SiteFooterData } from 
 
 type SiteFooterProps = {
   footer?: SiteFooterData;
+  /** Page Builder (test): extra links added after the Quick Links. */
+  extraQuickLinks?: LinkField[];
 };
 
 const defaultSocialLinks: LinkField[] = [
@@ -80,12 +82,13 @@ function FooterLink({ link }: { link: LinkField }) {
   );
 }
 
-export function SiteFooter({ footer }: SiteFooterProps) {
+export function SiteFooter({ footer, extraQuickLinks }: SiteFooterProps) {
   const socialLinks = footer?.socialLinks?.length ? footer.socialLinks : defaultSocialLinks;
   const legalLinks = footer?.legalLinks?.length ? footer.legalLinks : defaultLegalLinks;
   const parentStudentLinks = footer?.parentStudentLinks?.length ? footer.parentStudentLinks : defaultParentStudentLinks;
   const parentStudentLinksTitle = footer?.parentStudentLinksTitle || "Parents & Students";
-  const quickLinks = footer?.quickLinks?.length ? footer.quickLinks : defaultQuickLinks;
+  const baseQuickLinks = footer?.quickLinks?.length ? footer.quickLinks : defaultQuickLinks;
+  const quickLinks = extraQuickLinks?.length ? [...baseQuickLinks, ...extraQuickLinks] : baseQuickLinks;
   const quickLinksTitle = footer?.quickLinksTitle || "Quick Links";
   const contactItems = footer?.contactItems?.length ? footer.contactItems : defaultContactItems;
   const copyrightText = footer?.copyrightText || "© 2026 Sharjah American International School Dubai Campus";
