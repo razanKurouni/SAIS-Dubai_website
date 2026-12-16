@@ -4,7 +4,7 @@
  * These are NEW document types. The live website (main branch) does not know
  * them, so nothing created here appears on the live site.
  */
-import { CogIcon, DocumentIcon } from "@sanity/icons";
+import { FileText, Settings } from "lucide-react";
 import { builderSlugProblem } from "../../../src/content/builder-routes";
 import { BUILDER_MENU_PLACEMENTS, DEFAULT_BUILDER_MENU_PLACEMENT } from "../../../src/content/builder-menu";
 import { builderSectionTypeNames } from "./sections";
@@ -31,7 +31,7 @@ export const builderPage = {
   name: "builderPage",
   title: "Builder Page",
   type: "document",
-  icon: DocumentIcon,
+  icon: FileText,
   groups: [
     { name: "content", title: "Page content", default: true },
     { name: "menu", title: "Menu" },
@@ -201,7 +201,7 @@ export const builderSettings = {
   name: "builderSettings",
   title: "Page Builder Menu",
   type: "document",
-  icon: CogIcon,
+  icon: Settings,
   fields: [
     {
       name: "menuItems",

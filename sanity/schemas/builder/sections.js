@@ -5,21 +5,22 @@
  * holds words, images and links. Which component draws each block is decided
  * in src/components/builder/builder-sections.tsx.
  */
+// lucide-react is a direct dependency of the site; Sanity accepts any React icon component.
 import {
-  ArrowRightIcon,
-  BlockContentIcon,
-  CalendarIcon,
-  DocumentTextIcon,
-  HelpCircleIcon,
-  ImagesIcon,
-  LinkIcon,
-  NumberIcon,
-  PlayIcon,
-  SplitHorizontalIcon,
-  StarIcon,
-  TextIcon,
-  ThLargeIcon,
-} from "@sanity/icons";
+  Award,
+  CalendarDays,
+  Columns2,
+  GalleryHorizontal,
+  Hash,
+  LayoutGrid,
+  Link,
+  CircleQuestionMark,
+  MousePointerClick,
+  Newspaper,
+  PanelLeft,
+  Play,
+  Type,
+} from "lucide-react";
 import { bodyField, buttonField, buttonsField, imageField, itemsField, plainTextStart, titleField } from "./fields";
 
 const optionalTitle = (description) => titleField({ required: false, description });
@@ -45,7 +46,7 @@ export const pbImageText = {
   name: "pbImageText",
   title: "Image & Text",
   type: "object",
-  icon: SplitHorizontalIcon,
+  icon: Columns2,
   description: "A photo next to a title and text, on a white background. Choose which side the photo is on.",
   fields: [
     titleField(),
@@ -76,7 +77,7 @@ export const pbFeatureBand = {
   name: "pbFeatureBand",
   title: "Feature Band (curved colour panel)",
   type: "object",
-  icon: BlockContentIcon,
+  icon: PanelLeft,
   description:
     "A large photo with a coloured, curved panel holding a title and text (like \"Building Bright Futures\" on the homepage).",
   fields: [
@@ -105,7 +106,7 @@ export const pbText = {
   name: "pbText",
   title: "Text Block",
   type: "object",
-  icon: TextIcon,
+  icon: Type,
   description: "A centred title with an optional highlighted part, a subtitle and paragraphs. No image.",
   fields: [
     titleField(),
@@ -125,7 +126,7 @@ export const pbCardGrid = {
   name: "pbCardGrid",
   title: "Card Grid (photo cards)",
   type: "object",
-  icon: ThLargeIcon,
+  icon: LayoutGrid,
   description: "A row of photo cards, each with a title, short text and a button (like \"Our Learning Phases\").",
   fields: [
     titleField(),
@@ -139,7 +140,7 @@ export const pbSlider = {
   name: "pbSlider",
   title: "Image Slider",
   type: "object",
-  icon: ImagesIcon,
+  icon: GalleryHorizontal,
   description: "Slides with a photo, a title and text inside the curved colour frame, with arrows and dots (like on Student Life).",
   fields: [
     optionalTitle("Optional title above the slider."),
@@ -152,7 +153,7 @@ export const pbButtons = {
   name: "pbButtons",
   title: "Buttons Band",
   type: "object",
-  icon: ArrowRightIcon,
+  icon: MousePointerClick,
   description: "A short sentence with up to three coloured buttons (like the contact band under the homepage hero).",
   fields: [
     {
@@ -179,7 +180,7 @@ export const pbFaq = {
   name: "pbFaq",
   title: "Questions & Answers",
   type: "object",
-  icon: HelpCircleIcon,
+  icon: CircleQuestionMark,
   description: "Questions and answers on blue and teal cards, two per row (like the Admissions FAQ page).",
   fields: [
     titleField({ description: "For example \"Frequently Asked Questions\"." }),
@@ -192,7 +193,7 @@ export const pbFacts = {
   name: "pbFacts",
   title: "Facts & Figures",
   type: "object",
-  icon: NumberIcon,
+  icon: Hash,
   description: "Big numbers that count up, each with a label (like \"Facts & Figures\" on the homepage).",
   fields: [
     titleField(),
@@ -205,7 +206,7 @@ export const pbVideo = {
   name: "pbVideo",
   title: "Video",
   type: "object",
-  icon: PlayIcon,
+  icon: Play,
   description: "A wide video player with a cover photo (like on Our Campus).",
   fields: [
     imageField({ title: "Cover photo", description: "Shown before the video plays." }),
@@ -236,7 +237,7 @@ export const pbQuickLinks = {
   name: "pbQuickLinks",
   title: "Quick Link Cards",
   type: "object",
-  icon: LinkIcon,
+  icon: Link,
   description: "Wide coloured cards with text on one side and a photo on the other (like \"Quick Links\" on the homepage).",
   fields: [
     titleField(),
@@ -255,7 +256,7 @@ export const pbAccreditations = {
   name: "pbAccreditations",
   title: "Accreditations Logos",
   type: "object",
-  icon: StarIcon,
+  icon: Award,
   description: "A moving row of logos. Leave the logos empty to show the school's accreditations from the homepage.",
   fields: [
     optionalTitle("Defaults to \"Accreditations & Affiliations\"."),
@@ -271,7 +272,7 @@ export const pbTour = {
   name: "pbTour",
   title: "Book a Tour & Apply",
   type: "object",
-  icon: CalendarIcon,
+  icon: CalendarDays,
   description:
     "The school's standard \"Discover a Place…\" heading with the Book a Tour and Apply cards, as at the bottom of most pages. Its content comes from the homepage; you can change the heading here.",
   fields: [
@@ -286,7 +287,7 @@ export const pbNews = {
   name: "pbNews",
   title: "Latest News",
   type: "object",
-  icon: DocumentTextIcon,
+  icon: Newspaper,
   description: "The three latest news posts with a \"See All\" button (as on the homepage). Updates on its own.",
   fields: [optionalTitle("Defaults to \"Latest News\".")],
   preview: preview("Latest News", { fallbackTitle: "Latest News" }),
